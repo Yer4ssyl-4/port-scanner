@@ -1,0 +1,14 @@
+﻿--------------------------------------------------
+Target    : scanme.nmap.org (45.33.32.156)
+Ports     : 1-1024
+Threads   : 20
+Timeout   : 3.0s
+Started   : 2026-12-15 20:14:27
+--------------------------------------------------
+  PORT   STATE   SERVICE
+--------------------------------------------------
+Scan summary (sorted):
+  No open ports found.
+--------------------------------------------------
+Open ports: 0 / 1024 scanned
+Scan completed in 156.38 seconds

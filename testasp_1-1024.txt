@@ -1,0 +1,15 @@
+--------------------------------------------------
+Target    : testasp.vulnweb.com (44.238.29.244)
+Ports     : 1-1024
+Threads   : 50
+Timeout   : 1.0s
+Started   : 2026-12-15 20:11:49
+--------------------------------------------------
+  PORT   STATE   SERVICE
+  [+] 80     open    http
+--------------------------------------------------
+Scan summary (sorted):
+  80     open    http
+--------------------------------------------------
+Open ports: 1 / 1024 scanned
+Scan completed in 21.19 seconds

@@ -1,0 +1,14 @@
+﻿--------------------------------------------------
+Target    : testphp.vulnweb.com (44.228.249.3)
+Ports     : 1-1024
+Threads   : 20
+Timeout   : 3.0s
+Started   : 2026-12-15 20:17:09
+--------------------------------------------------
+  PORT   STATE   SERVICE
+--------------------------------------------------
+Scan summary (sorted):
+  No open ports found.
+--------------------------------------------------
+Open ports: 0 / 1024 scanned
+Scan completed in 156.42 seconds
